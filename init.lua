@@ -1,1 +1,2 @@
-require("cadefarragut")
+require("cadefarragut.lazy")
+print("hello")
